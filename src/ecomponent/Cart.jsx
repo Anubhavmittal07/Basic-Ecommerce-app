@@ -1,8 +1,9 @@
+import React from 'react'
 import "./Cart.css"
 export default function Cart({total,cart,product,removeitem})
 {
     return(
-        <div class="foot">
+        <div className="foot">
             <h3>My Cart : </h3>
             {cart.map((product,index)=>{
             return <span key={index}>

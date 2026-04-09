@@ -1,3 +1,4 @@
+import React from 'react'
 import Header from './ecomponent/Header'
 import {useState} from 'react';
 import './App.css'
@@ -5,7 +6,6 @@ import ProductList from './ecomponent/ProductList';
 import Cart from './ecomponent/Cart'
 import Counter from './Counter'
 //import search from "./ecomponent/search";
-
 import {useEffect} from 'react'
 
 export default function App(){
@@ -53,9 +53,8 @@ export default function App(){
     useEffect(()=>{console.log("Welcome"),[]})
 
     
-
     return(
-        <div class="app">
+        <div className="app">
             
             
             <Header cartcou={cart.length}></Header>
@@ -70,6 +69,5 @@ export default function App(){
 
         
         // </>
-
     );
 }

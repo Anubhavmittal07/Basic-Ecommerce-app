@@ -1,8 +1,9 @@
+import React from 'react'
 import './PrductCard.css'
 export default function PrductCard({product, addTocart}){
     return(
         <div>
-            <div class="box">
+            <div className="box">
             <img src={product.image} alt={product.name} />
             <h4>{product.name}</h4>
             <p>{product.price}</p>
