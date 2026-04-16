@@ -13,7 +13,7 @@ export default function ProductList({products,addTocart})
             <input type="text" placeholder='Enter key to search'
              value={search} 
              onChange={(e)=>setsearch(e.target.value)}/>
-
+            <br />
              {/* <ul>
                 {student.map((item,index)=>(<li key={index}>{item}</li>))}
              </ul> */}
